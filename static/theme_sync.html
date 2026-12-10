@@ -1,0 +1,12 @@
+<script>
+(function() {
+  const doc = window.parent.document;
+  const mq = window.parent.matchMedia('(prefers-color-scheme: dark)');
+  const sync = () => {
+    doc.documentElement.dataset.theme = mq.matches ? 'dark' : 'light';
+    doc.documentElement.classList.toggle('dark', mq.matches);
+  };
+  sync();
+  mq.addEventListener('change', sync);
+})();
+</script>

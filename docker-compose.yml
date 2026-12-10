@@ -1,0 +1,13 @@
+services:
+  retirement-app:
+    build: .
+    image: retirement:latest
+    container_name: retirement
+    ports:
+      - "8501:8501"
+    restart: unless-stopped
+    environment:
+      - STREAMLIT_SERVER_HEADLESS=true
+      - STREAMLIT_SERVER_ENABLE_CORS=false
+      - STREAMLIT_SERVER_ENABLE_XSRF_PROTECTION=false
+      - PYTHONUNBUFFERED=1

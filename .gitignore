@@ -1,0 +1,11 @@
+**/__pycache__/
+*.pyc
+# Local deployment details - keep them out of the public repo.
+*.local.env
+truenas.local.env
+# Test/scratch artifacts (not part of the app)
+_ui_shots/
+_ui_test*
+*.png
+.vscode/
+*.tar

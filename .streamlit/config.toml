@@ -1,0 +1,7 @@
+[server]
+# Hide the "Deploy" button (and the main menu deploy entry).
+# `headless=true` also disables the "Please wait..." email prompt on first run.
+headless = true
+
+[browser]
+gatherUsageStats = false

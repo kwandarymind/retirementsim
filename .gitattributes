@@ -1,0 +1,32 @@
+# Normalise line endings on check-in and check-out.
+#
+# A CRLF shell script has the shebang `#!/bin/bash\r`, which the kernel
+# reads as an interpreter path of "/bin/bash^M" and refuses to run:
+#     bad interpreter: /bin/bash^M: No such file or directory
+# The failure is silent until you try to execute the script, so keep every
+# script LF-only.
+#
+# `text=auto` lets git detect binary files and leave them alone; the
+# explicit rules below pin the types that must always be LF.
+
+* text=auto eol=lf
+
+# Scripts - these MUST be LF or they will not execute on Linux.
+*.sh text eol=lf
+*.bash text eol=lf
+*.py text eol=lf
+
+# Config and source files.
+*.html text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.toml text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+
+# Windows-native formats stay CRLF.
+*.bat text eol=crlf
+*.cmd text eol=crlf

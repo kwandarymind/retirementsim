@@ -1,0 +1,28 @@
+# Build context hygiene. Without this, `COPY . .` pulls the 292MB
+# retirement.tar, every test file and the __pycache__ into the image -
+# and the build context upload alone is ~300MB over the wire.
+
+# Transport artifacts / images
+*.tar
+retirement.tar
+
+# Tests are not part of the runtime app
+test_*.py
+tests/
+poc/
+
+# Python caches
+**/__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# VCS and editor cruft
+.git/
+.gitignore
+.vscode/
+*.png
+
+# Deployment notes (not needed at runtime)
+DEPLOYMENT.md
+
