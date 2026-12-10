@@ -1,0 +1,112 @@
+{
+  "is_couple": true,
+  "rrsp_1": 500000,
+  "tfsa_1": 250000,
+  "non_reg_1": 300000,
+  "non_reg_acb_1": 100000,
+  "rrsp_2": 525000,
+  "tfsa_2": 225000,
+  "non_reg_2": 325000,
+  "non_reg_acb_2": 200000,
+  "retirement_age": 61,
+  "retirement_age_2": 61,
+  "target_income": 100000,
+  "current_age": 60,
+  "province": "Ontario",
+  "province_2": "Ontario",
+  "current_age_2": 60,
+  "annual_savings": 0,
+  "savings_growth": 0.03,
+  "home_value": 1500000,
+  "downsize_age": 80,
+  "downsize_release_amount": 1400000,
+  "enable_rrsp_meltdown": true,
+  "meltdown_target_age": 61,
+  "meltdown_tax_bracket_ceiling": 75000,
+  "inflation_rate": 0.025,
+  "avg_growth_rate": 0.05,
+  "volatility": 0.03,
+  "tfsa_annual_limit": 7000,
+  "oas_threshold": 95000,
+  "oas_clawback_rate": 0.01,
+  "cpp_start": 71,
+  "cpp_start_2": 71,
+  "cpp_amount": 12000,
+  "oas_start": 71,
+  "oas_start_2": 71,
+  "oas_amount": 8000,
+  "enable_pension_splitting": true,
+  "withdrawal_strategy": "rrsp_first",
+  "lump_sum_events": [],
+  "death_events": [
+    {
+      "age": 90,
+      "person_idx": 0
+    },
+    {
+      "age": 91,
+      "person_idx": 1
+    }
+  ],
+  "income_schedule": [
+    {
+      "age": 61,
+      "income": 100000
+    },
+    {
+      "age": 70,
+      "income": 85000
+    },
+    {
+      "age": 75,
+      "income": 60000
+    },
+    {
+      "age": 80,
+      "income": 75000
+    },
+    {
+      "age": 85,
+      "income": 100000
+    },
+    {
+      "age": 90,
+      "income": 120000
+    }
+  ],
+  "hidden_columns": [],
+  "column_order": [
+    "Age",
+    "Income",
+    "Income (Inf-Adj)",
+    "RRSP Balance (P1)",
+    "RRSP Balance (P2)",
+    "TFSA Balance (P1)",
+    "TFSA Balance (P2)",
+    "Non-Reg Balance (P1)",
+    "Non-Reg Balance (P2)",
+    "RRSP Withdrawal",
+    "RRSP Withdrawal (P1)",
+    "RRSP Withdrawal (P2)",
+    "TFSA Withdrawal",
+    "TFSA Withdrawal (P1)",
+    "TFSA Withdrawal (P2)",
+    "Non-Reg Withdrawal",
+    "Non-Reg Withdrawal (P1)",
+    "Non-Reg Withdrawal (P2)",
+    "CPP",
+    "CPP (P1)",
+    "CPP (P2)",
+    "OAS",
+    "OAS (P1)",
+    "OAS (P2)",
+    "OAS Clawback",
+    "OAS Clawback (P1)",
+    "OAS Clawback (P2)",
+    "Total Withdrawal",
+    "Balance",
+    "Tax",
+    "Tax %",
+    "Pension Split (T1032)"
+  ]
+}
